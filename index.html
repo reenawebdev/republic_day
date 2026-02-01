@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <section>
+        <div>
+            <div>
+                <h1>HAPPY 77th REPUBLIC DAY</h1>
+                <p>Lets celebrate the sprit of unity</p>
+                <img style="width: 500px;" src="c:\Users\Janzz\Downloads\indian_flag.jpg" alt="The Indian Flag" />
+            </div>
+            <div>
+                <input id="flag_colors" type="number" name="no_of_colors" placeholder="No_of_colours" />
+                <input id="flag_strips" type="number" name="no_of_strips" placeholder="No_of_strips" />
+                <p id="flag_or_not">flag</p>
+            </div>
+            <button onclick="getFlag()">submit</button>
+            <div>
+                <script>
+                    let colors = document.getElementById("flag_colors");
+                    let strips = document.getElementById("flag_strips");
+                    let indian_flag = "";
+                    function getFlag() {
+                        if (colors.value == 3) {
+                            if (strips.value == 24) {
+                                indian_flag = "Indian flag";
+                            }
+                            else {
+                                indian_flag = "invalid value for colours";
+                            }
+
+                        }
+                        else {
+                            indian_flag = "invalid value for strips";
+                        }
+                        let output = document.getElementById("flag_or_not");
+                        output.innerHTML = indian_flag;
+                    }
+                </script>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
